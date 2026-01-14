@@ -129,6 +129,7 @@ Successfully configured a hierarchical three-layer network topology in Cisco Pac
 
 ### Ping Test Results (Server0 → Last Computer)
 ![Ping Test](images/Ping%20Test%20Result.png)
+
 *Figure 2: Successful ping test confirming end-to-end connectivity*
 
 ```bash
@@ -159,4 +160,5 @@ Round Trip Time:
 **Available Host IPs:** 254  
 **Used IPs:** 34 (server + switches + 31 computers)  
 **Reserved IPs:** 1-49 (infrastructure)  
+
 **DHCP Pool:** 50-84 (35 addresses)  
